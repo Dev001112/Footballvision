@@ -1,4 +1,4 @@
-# Football Action Detection Using YOLO11
+# Football Action Detection Using YOLO26
 
 A pretrained **YOLO11n** model is fine-tuned to detect three football actions — **challenge**, **play**, **throwin** — in images and video frames.
 
