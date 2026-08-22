@@ -1,0 +1,15 @@
+# generated datasets and training output (4.7 GB - never commit)
+footbal/
+football_yolo/
+runs/
+
+# notebook backup + checkpoints
+*.ipynb.bak
+.ipynb_checkpoints/
+__pycache__/
+
+# videos (uncomment to commit small demo clips)
+*.mp4
+*.avi
+*.mov
+*.mkv
